@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">MusicDJ</string>
+    <string name="transport_play">Воспроизвести</string>
+    <string name="transport_pause">Пауза</string>
+    <string name="transport_stop">Стоп</string>
+    <string name="transport_loop">Повтор</string>
+    <string name="transport_export_wav">WAV</string>
+    <string name="transport_bpm_minus">Уменьшить темп</string>
+    <string name="transport_bpm_plus">Увеличить темп</string>
+    <string name="timeline_add_track">+ Дорожка</string>
+    <string name="timeline_add_bars">+ 4 такта</string>
+    <string name="timeline_demo_track">Демо-трек</string>
+    <string name="timeline_clear_all">Очистить всё</string>
+    <string name="track_mute">Заглушить дорожку</string>
+    <string name="track_solo">Соло дорожки</string>
+    <string name="track_volume">Громкость дорожки</string>
+    <string name="track_select_timbre">Выбрать тембр</string>
+    <string name="track_delete">Удалить дорожку</string>
+    <string name="editor_tab_loops">Готовые лупы</string>
+    <string name="editor_tab_manual">Ручной (16 шагов)</string>
+    <string name="editor_controller_piano">Пианино</string>
+    <string name="editor_controller_guitar">Гитара</string>
+    <string name="editor_controller_drums">Драм-пэды</string>
+    <string name="editor_preview">Preview</string>
+    <string name="editor_save">Сохранить на таймлайн</string>
+    <string name="editor_empty_pause">Пусто / Пауза</string>
+    <string name="editor_sustain_label">Длит.:</string>
+    <string name="editor_auto_step">Авто-шаг</string>
+    <string name="editor_clear_bar">Очистить такт</string>
+    <string name="export_title">Экспорт в WAV</string>
+    <string name="export_in_progress">Рендеринг аудио...</string>
+    <string name="export_success">WAV-файл сохранён</string>
+    <string name="export_share">Поделиться WAV</string>
+    <string name="export_close">Готово</string>
+</resources>

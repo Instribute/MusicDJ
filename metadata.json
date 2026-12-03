@@ -1,0 +1,6 @@
+{
+  "name": "MusicDJ",
+  "description": "Пошаговый музыкальный секвенсор и луп-мейкер с 25 синтезированными тембрами, независимыми контроллерами (пианино, гитарный гриф, драм-пэды) и экспортом в WAV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
